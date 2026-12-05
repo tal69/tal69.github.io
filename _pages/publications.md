@@ -49,7 +49,7 @@ title: Publications
     <span class="authors">{{ p.authors }}</span>,
     “<span class="title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>”{% if p.date %}, {{ p.date }}{% endif %}.
     {%- if p.extras -%}
-      <span class="extras">
+      <span class="extras">&nbsp;
         {%- for e in p.extras -%} <a href="{{ e.url }}">{{ e.label }}</a>{%- endfor -%}
       </span>
     {%- endif -%}

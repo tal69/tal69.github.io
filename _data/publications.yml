@@ -422,8 +422,10 @@ working:
 
   - authors: "Tal Raviv, Yossi Bukchin"
     title:   "Escort-Flow Approach for Simultaneous Multi-Load Retrieval in Puzzle-Based Storage"
-    date:    "November 2026"
-    url:     "https://dx.doi.org/10.2139/ssrn.5397103"
+    date:    "July 2, 2026"
+    url:     "https://doi.org/10.2139/ssrn.5397103"
+    extras:
+      - { label: "SSRN", url: "https://ssrn.com/abstract=5397103" }
 
   - authors: "Carlos Aníbal Suárez, Antoine Deza, Tal Raviv"
     title:   "Admission and Assortment Optimization for Multi-size Automated Parcel Lockers"
